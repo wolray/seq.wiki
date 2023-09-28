@@ -74,7 +74,7 @@ public interface SeqQueue<T> extends SizedSeq<T>, Queue<T> {}
 ```
 
 ### JDK集合类的流式扩展
-#### ArrayList -> ArraySeq
+#### ArraySeq
 JDK内置`ArrayList`的流式扩展，自带它的全部方法和功能，同时也是个`SizedSeq`。除了能提供全部流式特性外，还可以添加一些额外方法，例如`swap`
 
 用于`toList`
