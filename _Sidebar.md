@@ -6,5 +6,5 @@
     * [基于现成元素](https://github.com/wolray/seq/wiki/creation#基于现成元素)
     * [基于递推关系](https://github.com/wolray/seq/wiki/creation#基于递推关系)
     * [基于正则匹配](https://github.com/wolray/seq/wiki/creation#基于正则匹配)
-    * [基于树/深度优先搜索](https://github.com/wolray/seq/wiki/creation#基于树/深度优先搜索)
+    * [基于树与深度优先搜索](https://github.com/wolray/seq/wiki/creation#基于树与深度优先搜索)
     * [基于有向图](https://github.com/wolray/seq/wiki/creation#基于有向图)
