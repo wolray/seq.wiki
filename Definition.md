@@ -85,13 +85,13 @@ public class ArraySeq<T> extends ArrayList<T> implements SizedSeq<T> {
 }
 ```
 
-#### LinkedList -> LinkedSeq
+#### LinkedSeq
 JDK内置`LinkedList`的流式扩展
 ```Java
 public class LinkedSeq<T> extends LinkedList<T> implements SeqList<T>, SeqQueue<T> {...}
 ```
 
-#### LinkedHashSet -> LinkedSeqSet
+#### LinkedSeqSet
 JDK内置`LinkedHashSet`的流式扩展
 
 用于`toSet`, `distinct`
@@ -99,7 +99,7 @@ JDK内置`LinkedHashSet`的流式扩展
 public class LinkedSeqSet<T> extends LinkedHashSet<T> implements SeqSet<T> {...}
 ```
 
-#### ConcurrentLinkedQueue -> ConcurrentSeq
+#### ConcurrentSeq
 JDK内置`ConcurrentLinkedQueue`的流式扩展，用于在多线程环境下进行聚合操作
 
 用于`toConcurrent`
