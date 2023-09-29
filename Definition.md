@@ -1,8 +1,8 @@
 # 流的定义与衍生类型
 
 ## 定义
-### 普通流（一元流）
-流的本质就是一个`consumer` of callback，根据`consumer`的参数个数不同，流可以自然的分为一元流，二元流，以及理论上任意正整数维度的多元流
+### 一元流
+在其他所有语言里你能见到的流的实现，本质上都是一元流。二元流、三元流是本框架独一无二的特性。它们在本质都是一个`consumer` of callback，根据`consumer`的参数个数不同，流可以自然的分为一元，二元，以及理论上任意正整数维度的多元。
 ```java
 public interface Seq<T> {
     void consume(Consumer<T> consumer);
@@ -112,7 +112,7 @@ JDK内置`ConcurrentLinkedQueue`的流式扩展，用于在多线程环境下进
 public class ConcurrentSeq<T> extends ConcurrentLinkedQueue<T> implements SizedSeq<T> {...}
 ```
 
-### 流式代理 SeqProxy
+### 流式代理
 除了可以利用上述的JDK原生集合类型的扩展，很多时候用户拿到的已经是一个现成的`List`或者`Set`了，这种情况，将它们变成流式API的最佳办法并不是创建一个新的`Seq`，而是使用代理
 ```java
 // collection代理，用处很少
