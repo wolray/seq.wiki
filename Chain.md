@@ -297,8 +297,8 @@ default <V> Seq<V> mapSub(Predicate<T> first, Predicate<T> last, Reducer<T, V> r
 default Seq<ArraySeq<T>> windowed(int size, int step, boolean allowPartial) {...}
 ```
 
-#### 按时间开窗 windowedByTime
-需要热流和异步流发布后才能完全发挥价值，效果与`windowed`类似，只不过将数量窗替换为了时间窗
+#### windowedByTime
+按时间开窗，需要热流和异步流发布后才能完全发挥价值，效果与`windowed`类似，只不过将数量窗替换为了时间窗
 ```java
 // 指定时间窗、步长、聚合方式开窗
 default <V> Seq<V> windowedByTime(long timeMillis, long stepMillis, Reducer<T, V> reducer) {...}
