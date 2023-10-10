@@ -38,8 +38,8 @@ public interface Consumer3<A, B, C> {
 
 
 ### 衍生接口
-#### 可迭代流 ItrSeq
-它既是`Iterable`，也是`Seq`，并提供一个额外的默认`zip`方法
+#### ItrSeq
+可迭代流，既是`Iterable`，也是`Seq`，并提供一个额外的默认`zip`方法
 ```java
 public interface ItrSeq<T> extends Iterable<T>, Seq<T> {
     // (1, 2, 3, 4) -> zip(0) -> (1, 0, 2, 0, 3, 0, 4, 0)
@@ -47,8 +47,8 @@ public interface ItrSeq<T> extends Iterable<T>, Seq<T> {
 }
 ```
 
-#### 可数流SizedSeq
-它在`ItrSeq`基础上更进一步，同时提供`size`和`isEmpty`方法，以及默认的`isNotEmpty`方法，可以直接对应`Collection`，后面的众多衍生实现类都直接继承`SizedSeq`。
+#### SizedSeq
+可数流，在`ItrSeq`基础上更进一步，同时提供`size`和`isEmpty`方法，以及默认的`isNotEmpty`方法，可以直接对应`Collection`，后面的众多衍生实现类都直接继承`SizedSeq`。
 ```java
 public interface SizedSeq<T> extends ItrSeq<T> {
     // (1, 2, 3, 4) -> size() -> 4
@@ -60,19 +60,19 @@ public interface SizedSeq<T> extends ItrSeq<T> {
 }
 ```
 
-#### List衍生流SeqList
+#### SeqList
 既是`List`也是`SizedSeq`，是对JDK原生`List`的极大扩展
 ```java
 public interface SeqList<T> extends SizedSeq<T>, List<T> {}
 ```
 
-#### Set衍生流SeqSet
+#### SeqSet
 既是`Set`也是`SizedSeq`，是对JDK原生`Set`的极大扩展
 ```java
 public interface SeqSet<T> extends SizedSeq<T>, Set<T> {}
 ```
 
-#### Queue衍生流SeqQueue
+#### SeqQueue
 既是`Queue`也是`SizedSeq`，是对JDK原生`Queue`的极大扩展
 ```java
 public interface SeqQueue<T> extends SizedSeq<T>, Queue<T> {}
