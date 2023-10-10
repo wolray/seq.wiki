@@ -35,7 +35,7 @@
       * [dropWhile](https://github.com/wolray/seq/wiki/Chain#dropwhile)
     * [onEach](https://github.com/wolray/seq/wiki/Chain#oneach)
       * [onEachIndexed](https://github.com/wolray/seq/wiki/Chain#oneachindexed)
-    * [sorting](https://github.com/wolray/seq/wiki/Chain#%sorting)
+    * [流的排序](https://github.com/wolray/seq/wiki/Chain#%流的排序)
       * [sorted/sortedDesc](https://github.com/wolray/seq/wiki/Chain#sortedsorteddesc)
       * [sortWith/sortWithDesc](https://github.com/wolray/seq/wiki/Chain#sortwithsortwithdesc)
       * [sortBy/sortByDesc](https://github.com/wolray/seq/wiki/Chain#sortbysortbydesc)
