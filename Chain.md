@@ -197,11 +197,11 @@ default <E> Seq<E> runningFold(E init, BiFunction<E, T, E> function) {...}
 
 ## distinct
 流的标准API之一，元素去重
-#### 直接去重
 ```java
 // (1, 1, 2, 2, 3) -> distinct() -> (1, 2, 3)
 default Seq<T> distinct() {...}
 ```
+
 #### distinctBy
 指定值函数去重
 ```java
