@@ -248,8 +248,8 @@ default Seq<T> filter(int n, Predicate<T> predicate) {...}
 只处理前n项
 ```java
 // (1, 2, 3, 4) -> onEach(2, System.out::println) -> (1, 2, 3, 4) while print 1, 2
-default Seq<T> onEach(Consumer<T> consumer) {
-    return c -> consume(consumer.andThen(c));
+default Seq<T> onEach(int n, Consumer<T> consumer) {
+    return c -> consume(c, n, consumer.andThen(c));
 }
 ```
 
